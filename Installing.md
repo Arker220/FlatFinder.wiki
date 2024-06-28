@@ -1,1 +1,0 @@
-Go through one of these methods to install FlatFinder.
