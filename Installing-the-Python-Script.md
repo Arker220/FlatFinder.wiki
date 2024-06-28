@@ -1,0 +1,1 @@
+This is easy. Just get the Python script and download the dependency "Requests". Run it, and bam!
