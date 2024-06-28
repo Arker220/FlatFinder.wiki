@@ -1,0 +1,1 @@
+Go to the newest release, which right now is 0.1 Alpha, and download the .appimage file. Then open it using an appimage launcher tool, like appimagelauncher, Gear Lever, etc. Bam! FlatFinder is ready!
