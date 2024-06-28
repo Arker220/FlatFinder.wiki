@@ -1,1 +1,1 @@
-Welcome to FlatFinder. This wiki will help you with installation for the program.
+Welcome to FlatFinder. This wiki will help you with installation for the program. [Installing from source? Click me!](https://github.com/Arker220/FlatFinder/archive/refs/heads/main.zip)
