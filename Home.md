@@ -1,0 +1,1 @@
+Welcome to FlatFinder. This wiki will help you with installation for the program.
